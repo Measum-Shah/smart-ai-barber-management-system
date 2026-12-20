@@ -1,0 +1,15 @@
+export const COLORS = {
+  canvas: '#FAF8F5',
+  surface: '#FFFFFF',
+  obsidian: '#141619',
+  slateSteel: '#1E2229',
+  brass: '#C59B27',
+  brassHover: '#A67F1A',
+  oxblood: '#8B2635',
+  navy: '#1D3557',
+  emerald: '#1B6B4A',
+  amber: '#B45309',
+  ink: '#141619',
+  muted: '#525866',
+  border: '#E5E7EB',
+};

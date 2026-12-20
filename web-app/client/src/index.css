@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    background-color: #FAF8F5;
+    color: #141619;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+}
+
+/* Subtle barber pole heritage accent bar */
+.barber-pole-strip {
+  background: repeating-linear-gradient(
+    -45deg,
+    #8B2635,
+    #8B2635 8px,
+    #FAF8F5 8px,
+    #FAF8F5 16px,
+    #1D3557 16px,
+    #1D3557 24px,
+    #FAF8F5 24px,
+    #FAF8F5 32px
+  );
+}

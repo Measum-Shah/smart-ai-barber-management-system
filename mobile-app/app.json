@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Smart Barber AI",
+    "slug": "smart-barber-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#141619"
+    },
+    "android": {
+      "package": "com.smartbarberai.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#141619"
+      }
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Allow Smart Barber AI to capture your front-facing selfie for optional hairstyle guidance.",
+          "photosPermission": "Allow Smart Barber AI to select a photo for optional hairstyle guidance."
+        }
+      ],
+      "expo-asset"
+    ]
+  }
+}
